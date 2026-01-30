@@ -1,0 +1,28 @@
+body {
+    background-color: black;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+h1 {
+    background-color: bisque;
+}
+p {
+    color: beige;
+}
+section {}
+article{}
+
+.intro{}
+.red{}
+.brown{}
+.content{
+    color: beige;
+}
+.yellow{}
+
+#title{}
+.content p{
+    color: rgb(red, green, blue);
+}
+section.content{
+    font-weight: 400;
+}
